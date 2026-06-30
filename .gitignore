@@ -1,0 +1,8 @@
+# Showcase público — nada sensible
+.env
+.env.*
+*.key
+credentials*.json
+.DS_Store
+node_modules/
+*.log

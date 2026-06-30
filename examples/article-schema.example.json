@@ -1,0 +1,31 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Cómo la IA transforma la captación inmobiliaria en 2026",
+  "description": "IA para inmobiliarias: automatiza captación, calificación y seguimiento de leads. Guía 2026.",
+  "datePublished": "2026-06-30",
+  "dateModified": "2026-06-30",
+  "inLanguage": "es-CL",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://tu-sitio.cl/ia-captacion-inmobiliaria-2026/"
+  },
+  "image": [
+    "https://tu-sitio.cl/wp-content/uploads/ia-captacion-inmobiliaria-2026.jpg"
+  ],
+  "keywords": "IA, inmobiliaria, automatización",
+  "author": {
+    "@type": "Organization",
+    "name": "Tu Marca",
+    "url": "https://tu-sitio.cl"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Tu Marca",
+    "url": "https://tu-sitio.cl",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://tu-sitio.cl/wp-content/uploads/logo.png"
+    }
+  }
+}
